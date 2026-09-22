@@ -2,7 +2,7 @@
 
 ### Basic Settings
 
-To start customizing the site, look for Owl Theme Settings in the Awesombar. In the settings, there are two fields—Light Theme Skin and Dark Theme Skin. Assigning skins for the fields will change the appearance of your Frappe site. You can choose a skin from pre-made the ones that came with the app, or you can create your own.
+To start customizing the site, look for Owl Theme Settings in the Awesombar. In the settings, there are two fields—Light Theme Skin and Dark Theme Skin. Assigning skins for the fields will change the appearance of your Frappe site. You can choose a skin from the pre-made ones that came with the app, or you can create your own.
 
 ### Other Settings
 
