@@ -7,6 +7,7 @@ To start customizing the site, look for Owl Theme Settings in the Awesombar. In 
 ### Other Settings
 
 Skins don’t immediately take effect between theme changes so you have to reload the site manually each time. You can skip this manual intervention by ticking the ‘Automatically reload desk each time the theme is changed’ checkbox.  
+
 The skins set in the Owl Theme Settings are considered the global defaults—the skin is applied to all desk users. You can however let users override the defaults by ticking the ‘Allow desk users to select their own themes’ checkbox. This setting allows desk users to choose skins of their own. See: 
 
 ### Setting Defaults
