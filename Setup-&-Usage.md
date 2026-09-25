@@ -25,5 +25,5 @@ To create a new skin, go to the Awesombar and type Hoot Skin. From the results, 
 ### Using Auto-Theme
 
 To auto-generate a color palette, first, select a Primary Buttons Background Color. Doing so will reveal the Auto-Theme button. Click the button to make the Auto-Theme dialog appear. 
-<img width="1920" height="947" alt="Auto-Theme modal" src="https://github.com/user-attachments/assets/030a2440-bc1d-4ae2-9d0a-01b3a13f3718" />
+<img width="1920" alt="Auto-Theme modal" src="https://github.com/user-attachments/assets/030a2440-bc1d-4ae2-9d0a-01b3a13f3718" />
 By default, the generated theme (or palette) colorizes the whole website but you can further customize it by ticking the check boxes.
